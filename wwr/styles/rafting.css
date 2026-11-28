@@ -191,6 +191,113 @@ header nav a:hover {
     color: var(--primary-color);
 }
 
+.contact-details {
+    border: 1px solid var(--accent1-color);
+    padding: 20px 16px;
+    margin-bottom: 12px;
+    text-align: center;
+
+}
+
+.contact-details h1 {
+    text-align: center;
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    border-bottom: 4px solid var(--secondary-color);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.contact-content form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 450px;
+    padding: 10px 0;
+}
+
+.contact-content textarea {
+    display: block;
+    width: 100%;
+    height: 150px;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.radio-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.radio-option input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
+
+.employees {
+    border: 1px solid var(--accent1-color);
+    padding: 20px 16px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.employees h2 {
+    text-align: center;
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    border-bottom: 4px solid var(--secondary-color);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+}
+
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.employee-gallery figure {
+    text-align: center;
+}
+
+.employee-gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.employee-gallery figcaption {
+    margin-top: 4px;
+    color: var(--primary-color);
+}
+
 
 footer {
     display: flex;
@@ -219,3 +326,4 @@ footer p {
     height: 40px;
     display: block;
 }
+
