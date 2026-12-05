@@ -1,3 +1,4 @@
+
 :root {
     --primary-color: #000000;
     --secondary-color: #e8c46a;
@@ -89,7 +90,6 @@ header nav a:hover {
     width: 80%;
     padding: 20px;
     transform: translate(-50%, -50%);
-    text-align: center;
     color: white;
     background-color: var(--accent1-color);
     opacity: 0.75;
@@ -109,23 +109,17 @@ header nav a:hover {
     float: right;
     width: 125px;
     height: auto;
-    margin-left: 20px;
-    margin-bottom: 8px;
-}
-
-.hero article p {
-    color: var(--accent2-color);
+    margin: 0 0 8px 20px;
 }
 
 .newsletter {
-    max-width: 1000px;
-    margin: 50px auto;
-    padding: 55px 80px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 40px;
-    text-align: center;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 55px 80px;
     color: white;
     background-color: var(--accent1-color);
     border-radius: 8px;
@@ -133,13 +127,13 @@ header nav a:hover {
 
 .newsletter-content {
     max-width: 650px;
-    margin: 0 auto 30px;
+    margin: 0 auto;
 }
 
 .newsletter-content h2 {
+    margin-bottom: 12px;
     font-family: var(--heading-font);
     font-size: 2.4rem;
-    margin-bottom: 12px;
 }
 
 .newsletter-content p {
@@ -187,6 +181,32 @@ header nav a:hover {
     background-color: var(--accent2-color);
 }
 
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.grid-item {
+    padding: 20px;
+    border: 1px solid var(--accent1-color);
+    background-color: var(--accent2-color);
+}
+
+.grid-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.grid-item h2 {
+    margin: 15px 0;
+    font-family: var(--heading-font);
+}
+
 .call-to-action {
     padding: 40px;
     text-align: center;
@@ -202,98 +222,67 @@ header nav a:hover {
     border-radius: 5px;
 }
 
-.home-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    padding: 40px;
-    margin: 0 215px;
-}
-
-.grid-item {
-    padding: 20px;
-    border: 1px solid var(--accent1-color);
-    text-align: center;
-    background-color: var(--accent2-color);
-}
-
-.grid-item img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-}
-
-.grid-item h2 {
-    margin: 15px 0;
-    font-family: var(--heading-font);
-}
-
-.history, .adventures {
+.history, .adventures, .contact-details, .employees {
     padding: 20px 16px;
     margin-bottom: 12px;
     border: 1px solid var(--accent1-color);
+    text-align: center;
 }
 
-.history h2, .adventures h2 {
+.history h2, .adventures h2, .contact-details h1, .employees h2 {
     margin-bottom: 16px;
     padding-bottom: 8px;
     border-bottom: 4px solid var(--secondary-color);
-    text-align: center;
     font-family: var(--heading-font);
 }
 
 .history-content {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
     align-items: center;
+    gap: 20px;
 }
 
 .history-content img {
     width: 100%;
 }
 
-.adventure-gallery {
+.adventure-gallery, .employee-gallery {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
     gap: 12px;
 }
 
-.adventure-gallery figure {
+.adventure-gallery {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.employee-gallery {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.adventure-gallery figure, .employee-gallery figure {
     text-align: center;
 }
 
-.adventure-gallery img {
+.adventure-gallery img, .employee-gallery img {
     width: 100%;
     height: 150px;
     object-fit: cover;
 }
 
-.adventure-gallery figcaption {
+.employee-gallery img {
+    height: 220px;
+}
+
+.adventure-gallery figcaption, .employee-gallery figcaption {
     margin-top: 4px;
-}
-
-
-.contact-details {
-    padding: 20px 16px;
-    margin-bottom: 12px;
-    border: 1px solid var(--accent1-color);
-    text-align: center;
-}
-
-.contact-details h1, .employees h2 {
-    margin-bottom: 16px;
-    padding-bottom: 8px;
-    border-bottom: 4px solid var(--secondary-color);
-    text-align: center;
-    font-family: var(--heading-font);
 }
 
 .contact-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
     align-items: start;
+    gap: 20px;
 }
 
 .contact-content form {
@@ -342,58 +331,7 @@ header nav a:hover {
 }
 
 .employees {
-    padding: 20px 16px;
     margin: 20px 0;
-    border: 1px solid var(--accent1-color);
-    text-align: center;
-}
-
-.employee-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-}
-
-.employee-gallery figure {
-    text-align: center;
-}
-
-.employee-gallery img {
-    width: 100%;
-    height: 75%;
-    object-fit: cover;
-}
-
-.employee-gallery figcaption {
-    margin-top: 4px;
-}
-
-.trips-hero {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 450px;
-    padding: 60px 30px;
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
-        url("../images/wwr_home.jpg") center/cover no-repeat;
-    text-align: center;
-    color: white;
-}
-
-.trips-hero-content {
-    max-width: 750px;
-}
-
-.trips-hero h1 {
-    margin-bottom: 20px;
-    font-size: 3.5rem;
-}
-
-.trips-hero p {
-    margin-bottom: 30px;
-    font-size: 1.2rem;
-    line-height: 1.7;
 }
 
 .trips-intro {
@@ -406,7 +344,7 @@ header nav a:hover {
 .trips-intro h2, .trip-table-section h2 {
     margin-bottom: 20px;
     font-size: 2.2rem;
-    color: #294f73;
+    color: var(--accent1-color);
 }
 
 .trips-intro p, .trip-table-section p {
@@ -430,7 +368,6 @@ header nav a:hover {
 }
 
 .trip-card:hover {
-    color: var(--primary-color);
     background-color: var(--secondary-color);
 }
 
@@ -473,7 +410,6 @@ header nav a:hover {
     line-height: 1.9;
 }
 
-
 .trip-table-section {
     max-width: 1200px;
     margin: 15px auto;
@@ -506,7 +442,7 @@ header nav a:hover {
 
 .trips-cta {
     margin: 15px;
-    padding: 15px 5px;
+    padding: 30px 15px;
     background-color: var(--accent1-color);
     color: white;
     text-align: center;
@@ -527,7 +463,7 @@ header nav a:hover {
     display: inline-block;
     padding: 15px 35px;
     background-color: var(--secondary-color);
-    color: black;
+    color: var(--primary-color);
     text-decoration: none;
     font-weight: bold;
 }
@@ -543,7 +479,6 @@ footer {
     padding: 16px 24px;
     border: 1px solid var(--accent1-color);
     background-color: var(--secondary-color);
-    opacity: 0.75;
 }
 
 .socialmedia {
@@ -560,4 +495,3 @@ footer {
     width: 40px;
     height: 40px;
 }
-
